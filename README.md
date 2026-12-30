@@ -75,5 +75,3 @@ About 14,000 lines of code, including the commentary script.
 The source code is **private** and is not part of this repository.
 
 © 2026 Aaryyan Bahl. All rights reserved. No license is granted to copy, modify, distribute or use this project, its screenshots or its design. See [LICENSE](LICENSE).
-
-If you're a recruiter or hiring manager and want a walkthrough or a live demo, contact me on [LinkedIn](https://www.linkedin.com/in/aaryyan-bahl) or through my [GitHub profile](https://github.com/aaryyan1).
