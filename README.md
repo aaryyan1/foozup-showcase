@@ -4,7 +4,7 @@
 
 Foozup is a 3D foosball game I designed and built for playing with friends in one room. A laptop or TV shows the table, and each player's phone becomes their rods. Scan a QR code, pick a side and play. There is no app to install on the phone, and the game runs offline over your own Wi-Fi.
 
-![A save in a live match, with a PlayStyle badge and commentary](screenshots/01-save.jpg)
+![Courtois makes a save for Real Madrid against Liverpool](screenshots/01-save.jpg)
 
 ## Highlights
 
@@ -13,7 +13,7 @@ Foozup is a 3D foosball game I designed and built for playing with friends in on
 - **Skill first**: timed rebounds send a shot back faster than it came, shot energy stops spamming, and goals always come from play.
 - **Three assist levels**: Rookie helps with aim and rod switching, Pro helps less, and Legend is mostly manual. Different levels can play each other.
 - **Three modes**: Classic (first to a target), Timed (with a golden goal) and Arcade, with 12 power-ups such as Fireball, Brick Wall, Freeze and Earthquake.
-- **Players that matter**: every figure has ratings and PlayStyles that change how it plays, from curling shots to a keeper with a longer reach.
+- **Real squads**: 120 teams from the Premier League, La Liga, Serie A, Bundesliga, Ligue 1 and international football. Every figure has ratings and PlayStyles that change how it plays, from curling shots to a keeper with a longer reach.
 - **Matchday feel**: about 30 goal celebrations, slow-motion replays, kick-off line-ups, five cameras, a reacting crowd and 13 stadiums besides the classic arena.
 - **Live commentary**: seven commentator pairs react to the score, shot speed and players, using neural voices that run on the laptop.
 
@@ -22,7 +22,7 @@ Foozup is a 3D foosball game I designed and built for playing with friends in on
 ### Lobby: join by QR code, choose teams and set up the match
 ![Lobby](screenshots/02-lobby.jpg)
 
-### Goal: the scorer celebrates
+### Goal: Harry Kane celebrates for Bayern
 ![Goal celebration](screenshots/03-goal-celebration.jpg)
 
 ### Slow-motion replay from the side of the table
@@ -34,14 +34,17 @@ Foozup is a 3D foosball game I designed and built for playing with friends in on
 ### Kick-off line-ups
 ![Line-ups](screenshots/06-line-ups.jpg)
 
-### Squad view: ratings, and what each PlayStyle does on the table
+### Squad view: Real Madrid's ratings, and what each PlayStyle does on the table
 ![Squad and PlayStyles](screenshots/07-squad-and-playstyles.jpg)
 
 ### Arcade settings: choose the power-ups and how often they appear
 ![Arcade settings](screenshots/08-arcade-settings.jpg)
 
-### Team picker
+### Team picker: 96 clubs from five leagues, plus 24 national teams
 ![Team picker](screenshots/09-team-picker.jpg)
+
+### Full time: result, stats and the all-time record
+![Full time](screenshots/12-full-time.jpg)
 
 ### On the phone: shot pad, live mini-map, rod buttons and slider
 ![Phone controller](screenshots/10-phone-controller.jpg)
@@ -49,7 +52,7 @@ Foozup is a 3D foosball game I designed and built for playing with friends in on
 ### On the phone: pick a side
 ![Phone lobby](screenshots/11-phone-lobby.jpg)
 
-*All screenshots are taken from the running game. The clubs, players and venue names in them are invented for the demo.*
+*All screenshots are taken from the running game.*
 
 ## How it works
 
@@ -75,3 +78,5 @@ About 14,000 lines of code, including the commentary script.
 The source code is **private** and is not part of this repository.
 
 © 2026 Aaryyan Bahl. All rights reserved. No license is granted to copy, modify, distribute or use this project, its screenshots or its design. See [LICENSE](LICENSE).
+
+*Foozup is a personal, non-commercial fan project. It is not affiliated with or endorsed by any club, league, national team, player, stadium or EA SPORTS. Names, crests and other trademarks belong to their owners.*
